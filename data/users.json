@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Rivers",
+    "role": "Senior Developer",
+    "department": "Engineering",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Samantha Chen",
+    "role": "UX Designer",
+    "department": "Design",
+    "available": false
+  },
+  {
+    "id": 3,
+    "name": "Jordan Taylor",
+    "role": "Project Manager",
+    "department": "Operations",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Maria Garcia",
+    "role": "Marketing Lead",
+    "department": "Marketing",
+    "available": false
+  },
+  {
+    "id": 5,
+    "name": "David Kim",
+    "role": "Backend Engineer",
+    "department": "Engineering",
+    "available": true
+  }
+]

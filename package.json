@@ -1,0 +1,17 @@
+{
+  "name": "team-availability-tracker",
+  "version": "1.0.0",
+  "description": "Simple full-stack team availability tracker for internship submission.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "availability",
+    "dashboard",
+    "internship",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}

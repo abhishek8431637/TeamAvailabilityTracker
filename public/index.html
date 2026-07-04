@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Availability Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="dashboard">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Internship Project</p>
+          <h1>Team Availability Tracker</h1>
+        </div>
+        <div class="summary" aria-live="polite">
+          <span id="availableCount">0</span>
+          <small>Available Now</small>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="Dashboard filters">
+        <label class="search-box">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Name, role, or department">
+        </label>
+        <div class="filters" role="group" aria-label="Availability filter">
+          <button class="filter-button active" data-filter="all" type="button">All</button>
+          <button class="filter-button" data-filter="available" type="button">Available</button>
+          <button class="filter-button" data-filter="busy" type="button">Busy</button>
+        </div>
+      </section>
+
+      <section class="table-card" aria-label="Team availability list">
+        <div class="table-header">
+          <span>Team Member</span>
+          <span>Department</span>
+          <span>Status</span>
+          <span>Toggle</span>
+        </div>
+        <div id="userList" class="user-list"></div>
+        <p id="emptyState" class="empty-state" hidden>No team members match this filter.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
